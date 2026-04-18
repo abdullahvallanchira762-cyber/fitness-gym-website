@@ -1,2 +1,2 @@
 # fitness-gym-website
-Responsive gym website UI — built with HTML, CSS &amp; JS. Includes ScrollReveal animations, mobile hamburger menu, class listings, trainer profiles, and a gradient-styled layout.
+Responsive gym website UI — built with HTML, CSS &amp; JS. Includes ScrollReveal animations, mobile hamburger menu, class listings, trainer profiles, and a gradient-styled layout.A responsive gym landing page built with HTML, CSS, and vanilla JavaScript. Features smooth scroll animations via ScrollReveal, mobile-friendly navigation, and sections for services, classes, trainers, and contact info.
